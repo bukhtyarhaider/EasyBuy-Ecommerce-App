@@ -1,72 +1,95 @@
-### EasyBuy | Ecommerce Cross Platfrom (React Native) App
+<div align="center">
 
-> <img align="right" alt="Programming" src="image/easybuy_preview.png" height="200" />
-> Ecommerce is buying and selling that is conducted in an online environment, through an ecommerce application. An application is a software program designed to accomplish one or more tasks in a particular software environment. An ecommerce application is a software application that is specifically designed to support the creation of an ecommerce application or add functionality to it. Plug-ins and add-ons to ecommerce application software are included, but applications that don’t have specific ecommerce utility wouldn’t be considered. What is integral to one ecommerce app may not be needed at all for another. 'EasyBuy' come app with a complete solve to Ecommerce problems
->
-> `Ecommrce` `Cross Platform` `React Native` `Node` <br> [![Android App](https://img.shields.io/badge/Android-App-00C853?logo=android&logoColor=ffffff)](https://github.com/bukhtyarhaider/EasyBuy-Ecommerce_App/releases/download/app/EasyBuy-V1_9.apk)
+# EasyBuy
 
-[![Up to Date](https://github.com/ikatyang/emoji-cheat-sheet/workflows/Up%20to%20Date/badge.svg)](https://github.com/UsamaSarwar/reactnative-ecommerce-charlie)
+**Open-source React Native eCommerce application with customer shopping flows and admin product management.**
 
-## `Development Stack` ➡️ [![Development Stack ](https://img.shields.io/badge/Made-with-React?logo=react&logoColor=ffffff)]()
+[![React Native](https://img.shields.io/badge/React_Native-Mobile_App-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
+[![Android build](https://img.shields.io/badge/Download-Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/bukhtyarhaider/EasyBuy-Ecommerce-App/releases/download/app/EasyBuy-V1_9.apk)
+[![GitHub stars](https://img.shields.io/github/stars/bukhtyarhaider/EasyBuy-Ecommerce-App?style=for-the-badge&logo=github)](https://github.com/bukhtyarhaider/EasyBuy-Ecommerce-App/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/bukhtyarhaider/EasyBuy-Ecommerce-App?style=for-the-badge&logo=github)](https://github.com/bukhtyarhaider/EasyBuy-Ecommerce-App/forks)
 
-### `Backend on NodeJs` ➡️ [https://github.com/abidrazaa/backend-node](https://github.com/abidrazaa/backend-node)
+</div>
 
-Open-Source React Native Ecommerce Cross Platform Mobile App :iphone:
+<img align="right" alt="EasyBuy React Native eCommerce app preview" src="image/easybuy_preview.png" height="220" />
 
-## Features :memo:
+EasyBuy is a cross-platform mobile commerce project that demonstrates a complete customer journey—from authentication and product discovery to cart and checkout—alongside an admin experience for managing catalog data.
 
-- [x] Stack Naviagtion
-- [x] Splash Screen
-- [x] Login Screen
-- [x] Signup Screen
-- [x] Forget Screen
-- [x] User Profile Screen
-- [x] My Account Screen
-- [x] Update Password Screen
-- [x] Admin Login
-- [x] Admin Dashboard
-- [x] Admin Add Product
-- [x] Admin View Product
-- [x] Admin Edit Product
-- [x] Cart Screen
-- [x] Checkout Screen
+The repository is useful as a learning reference, portfolio project, or starting point for developers exploring React Native eCommerce architecture.
 
-## How to Run App :white_check_mark:
+## Features
 
-### `Clone the repo`
+### Customer experience
 
-To clone this repo, type the following command
+- Splash and onboarding flow
+- Login, registration, and password recovery
+- User profile and account management
+- Product browsing and product details
+- Shopping cart
+- Checkout flow
 
+### Admin experience
+
+- Separate admin authentication
+- Admin dashboard
+- Add products
+- View catalog inventory
+- Edit product information
+
+## Technology
+
+- React Native
+- JavaScript
+- React Navigation
+- Node.js backend integration
+- Android application build
+
+Companion backend: [abidrazaa/backend-node](https://github.com/abidrazaa/backend-node)
+
+## Run locally
+
+### Prerequisites
+
+- Node.js and npm
+- A React Native-compatible development environment
+- Android Studio/emulator or a physical Android device
+
+### Setup
+
+```bash
+git clone https://github.com/bukhtyarhaider/EasyBuy-Ecommerce-App.git
+cd EasyBuy-Ecommerce-App
+npm install
+npm start
 ```
-git clone https://github.com/UsamaSarwar/reactnative-ecommerce-charlie.git
-```
 
-### `Node Package Manager`
+If the Metro cache becomes stale:
 
-To install all the dependencies, use node package manager and run the command
-
-```
-npm i
-```
-
-### `npm start`
-
-Runs your app in development mode.
-
-Open it in the [Expo app](https://expo.io) on your phone to view it. It will reload if you save edits to your files, and you will see build errors and logs in the terminal.
-
-Sometimes you may need to reset or clear the React Native packager's cache. To do so, you can pass the `--reset-cache` flag to the start script:
-
-```
+```bash
 npm start -- --reset-cache
-# or
-yarn start -- --reset-cache
 ```
 
-# v22.07.28
+Follow the React Native CLI instructions printed in the terminal to launch the app on an emulator or device.
 
-The demonstration of Signup flow and the flow of login from normal user and admin can be seen from [here](https://drive.google.com/drive/folders/1jnFENm2_fdwvpfrqEZxrqx9pOThvSMa3)
+## Demo resources
 
-The demonstration of the app can be seen from [here](https://drive.google.com/drive/folders/1PNyGSzUDNxUtrmtVk9bp8Lp82INrSct-)
+- [Authentication and sign-up flow](https://drive.google.com/drive/folders/1jnFENm2_fdwvpfrqEZxrqx9pOThvSMa3)
+- [Application demonstration](https://drive.google.com/drive/folders/1PNyGSzUDNxUtrmtVk9bp8Lp82INrSct-)
+- [Android APK release](https://github.com/bukhtyarhaider/EasyBuy-Ecommerce-App/releases/download/app/EasyBuy-V1_9.apk)
 
+## Project status
 
+EasyBuy is an educational open-source project and reference implementation. Before production use, review authentication, API configuration, payment handling, secrets, dependency versions, error states, accessibility, and automated tests.
+
+## Contributing
+
+Contributions are welcome for documentation, bug fixes, dependency upgrades, tests, accessibility, and improvements to customer or admin workflows.
+
+1. Fork the repository.
+2. Create a focused feature branch.
+3. Make and test your change.
+4. Open a pull request explaining the user impact.
+
+---
+
+Maintained by [Bukhtyar Haider](https://github.com/bukhtyarhaider) · Explore more [open-source projects](https://github.com/bukhtyarhaider?tab=repositories)
